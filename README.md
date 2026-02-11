@@ -14,5 +14,5 @@ As I unfortunately do not have the rights to the training set I used, I am not a
 ## Info on Training Process
 As the data set I had used only contained around 100 usable Pictures, I had to rely heavily on image augmentation to achieve any result. Unfortunately, because of this, the results are not perfect. In a scenario with a significantly larger data set, I believe the results could have been a lot better. I would also recommend to then use less image augmentation.
 
-##Paper
+## Paper
 The paper the project was used in can be found under the following DOI: 10.18420/AKWI2025_12
